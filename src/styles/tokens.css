@@ -1,0 +1,43 @@
+:root {
+  /* Palette */
+  --color-background: #080A12;
+  --color-background-secondary: #101422;
+  --color-surface: #171C29;
+  --color-surface-elevated: #272C3A;
+  --color-text-primary: #E9EDF0;
+  --color-text-secondary: #A8AFBC;
+  --color-text-muted: #777F8E;
+  --color-accent: #D9F36A;
+  --color-border: #343A48;
+
+  /* Derived atmospheric tones */
+  --color-accent-hover: #E4FA84;
+  --color-border-subtle: rgba(52, 58, 72, 0.55);
+  --color-header-scrolled: rgba(8, 10, 18, 0.88);
+  --color-overlay-dark: rgba(8, 10, 18, 0.62);
+
+  /* Typography */
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Responsive Type Scale */
+  --text-hero: clamp(1.68rem, 5.6vw, 5.5rem);
+  --text-h2: clamp(1.48rem, 4.2vw, 3.75rem);
+  --text-h3: clamp(1.375rem, 2.5vw, 2.35rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --text-body: clamp(0.95rem, 1.05vw, 1.0625rem);
+  --text-mono: 0.8125rem;
+  --text-mono-sm: 0.8125rem;
+
+  /* Layout & Rhythm */
+  --container-max: 1400px;
+  --gutter: clamp(1.25rem, 4.2vw, 3.5rem);
+  --section-space: clamp(4.25rem, 7vw, 6.75rem);
+  --header-height: 76px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 220ms;
+  --duration-med: 550ms;
+  --duration-slow: 850ms;
+}
