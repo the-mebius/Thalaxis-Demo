@@ -1,7 +1,7 @@
 /**
- * Progressive enhancement only: all markup lives in index.html.
+ * Progressive enhancement only: all markup lives in HTML files.
  * Handles header scroll state, mobile navigation drawer, reduced-motion video,
- * subtle scroll reveals, and placeholder route notices.
+ * subtle scroll reveals, placeholder route notices, and contact form submission.
  */
 const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 if (!reducedMotionQuery.matches) {
@@ -14,6 +14,7 @@ initHeroVideo(reducedMotionQuery);
 initScrollReveals(reducedMotionQuery);
 initPlaceholderLinks();
 syncCopyrightYear();
+initContactForm();
 
 function initHeaderScroll() {
   const header = document.querySelector('[data-site-header]');
@@ -153,4 +154,41 @@ function initPlaceholderLinks() {
 function syncCopyrightYear() {
   const yearEl = document.querySelector('[data-current-year]');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+}
+
+function initContactForm() {
+  const form = document.getElementById('contact-form');
+  const messageEl = document.getElementById('form-message');
+  if (!form || !messageEl) return;
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const formData = new FormData(form);
+
+    // Ensure Formspree sets the reply-to to the user's email input
+    if (formData.has('email')) {
+      formData.set('_replyto', formData.get('email'));
+    }
+
+    messageEl.textContent = 'Sending your enquiry...';
+
+    try {
+      const response = await fetch('https://formspree.io/f/xjyyaywg', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        messageEl.textContent = 'Thank you. Your enquiry has been received and we will be in touch shortly.';
+        form.reset();
+      } else {
+        messageEl.textContent = 'Oops! There was a problem submitting your enquiry.';
+      }
+    } catch (error) {
+      messageEl.textContent = 'Oops! There was a problem submitting your enquiry.';
+    }
+  });
 }

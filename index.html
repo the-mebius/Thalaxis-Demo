@@ -27,7 +27,10 @@
       content="Engineering the next generation of autonomous marine technology for the surface and the subsea frontier."
     />
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./public/icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./public/icon/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
 
     <!-- Fonts: Space Grotesk & IBM Plex Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,19 +56,12 @@
 
         <nav class="site-nav" aria-label="Primary navigation">
           <a class="site-nav__link" href="#systems">SYSTEMS</a>
-          <a class="site-nav__link" href="#philosophy">COMPANY</a>
-          <a
-            class="site-nav__link"
-            href="#contact"
-            data-planned-route="/careers"
-            data-placeholder-note="Careers page is not yet published. Connect with the Thalaxis team below."
-          >
-            CAREERS
-          </a>
+          <a class="site-nav__link" href="about.html">COMPANY</a>
+          <a class="site-nav__link" href="#careers">CAREERS</a>
         </nav>
 
         <div class="site-header__actions">
-          <a class="site-header__cta" href="#contact">GET IN TOUCH</a>
+          <a class="site-header__cta" href="contact.html">GET IN TOUCH</a>
           <button
             type="button"
             class="nav-toggle"
@@ -94,25 +90,19 @@
             </a>
           </li>
           <li>
-            <a class="mobile-nav__link" href="#philosophy" data-mobile-nav-link>
+            <a class="mobile-nav__link" href="about.html" data-mobile-nav-link>
               <span>COMPANY</span>
               <span>02</span>
             </a>
           </li>
           <li>
-            <a
-              class="mobile-nav__link"
-              href="#contact"
-              data-planned-route="/careers"
-              data-placeholder-note="Careers page is not yet published. Connect with the Thalaxis team below."
-              data-mobile-nav-link
-            >
+            <a class="mobile-nav__link" href="#careers" data-mobile-nav-link>
               <span>CAREERS</span>
               <span>03</span>
             </a>
           </li>
           <li>
-            <a class="mobile-nav__link" href="#contact" data-mobile-nav-link>
+            <a class="mobile-nav__link" href="contact.html" data-mobile-nav-link>
               <span>GET IN TOUCH</span>
               <span>04</span>
             </a>
@@ -149,12 +139,6 @@
         <div class="container hero__container">
           <div class="hero__grid">
             <div class="hero__content">
-              <span class="section-label hero__label hero__entrance">
-                AUTONOMOUS MARINE SYSTEMS
-              </span>
-              <p class="hero__description hero__entrance hero__entrance--delay-1">
-                Engineering the next generation of autonomous marine technology.
-              </p>
               <h1 class="hero__title hero__entrance hero__entrance--delay-2">
                 <span class="hero__title-line">Intelligence Beneath.</span>
                 <span class="hero__title-line">Capability Beyond.</span>
@@ -163,7 +147,7 @@
 
             <div class="hero__actions hero__entrance hero__entrance--delay-3">
               <a class="btn btn--primary" href="#systems">EXPLORE THE SYSTEMS</a>
-              <a class="btn btn--secondary" href="#contact">TALK TO US</a>
+              <a class="btn btn--secondary" href="contact.html">TALK TO US</a>
             </div>
           </div>
         </div>
@@ -210,18 +194,19 @@
 
               <div class="product-showcase__media">
                 <div class="product-showcase__stage product-showcase__stage--surface">
-                  <!-- Place asv.png in public/media/ and replace span below with:
-                  <img
+                  <!-- Place asv.png in public/media/ and replace span below with: -->
+                  <video
                     class="product-showcase__img"
-                    src="/media/asv.png"
+                    src="./public/media/ASV Final.MP4"
                     alt="Thalaxis Autonomous Surface Vessel (ASV) studio render against dark background"
+                    autoplay
+                    muted
+                    playsinline
+                    loop
                     loading="lazy"
                     decoding="async"
-                    sizes="(max-width: 1024px) 100vw, 56vw"
-                  />
-                  -->
-                  <span class="product-showcase__pending">01 // SURFACE PLATFORM — ASV</span>
-                  <div class="product-showcase__vignette" aria-hidden="true"></div>
+                  ></video>
+            
                 </div>
               </div>
             </article>
@@ -247,18 +232,19 @@
 
               <div class="product-showcase__media">
                 <div class="product-showcase__stage product-showcase__stage--subsea">
-                  <!-- Place auv.png in public/media/ and replace span below with:
-                  <img
+                  <!-- Place auv.png in public/media/ and replace span below with: -->
+                  <video
                     class="product-showcase__img"
-                    src="/media/auv.png"
+                    src="./public/media/AUV Final.MP4 Final.MP4"
                     alt="Thalaxis Autonomous Underwater Vehicle (AUV) render in dark subsea lighting"
+                    autoplay
+                    muted
+                    playsinline
+                    loop
                     loading="lazy"
                     decoding="async"
-                    sizes="(max-width: 1024px) 100vw, 56vw"
-                  />
-                  -->
-                  <span class="product-showcase__pending">02 // SUBSEA PLATFORM — AUV</span>
-                  <div class="product-showcase__vignette" aria-hidden="true"></div>
+                  ></video>
+                  
                 </div>
               </div>
             </article>
@@ -361,7 +347,7 @@
             <div class="closing-cta__action">
               <a
                 class="btn btn--primary"
-                href="#contact"
+                href="contact.html"
                 data-planned-route="/contact"
                 data-placeholder-note="Direct contact channels will be added once supplied."
               >
@@ -374,60 +360,55 @@
     </main>
 
     <!-- FOOTER -->
-    <footer id="footer" class="site-footer">
-      <div class="container">
-        <div class="site-footer__top">
-          <div class="site-footer__brand">
-            <!-- Replace wordmark with official logo image when supplied:
-            <img class="site-footer__logo-img" src="/media/logo.svg" alt="Thalaxis Technology" loading="lazy" decoding="async" />
-            -->
-            <span class="site-footer__wordmark">THALAXIS.</span>
-            <p class="site-footer__tagline">ENGINEERING BEYOND BOUNDARIES.</p>
-          </div>
-
-          <div class="site-footer__columns">
-            <nav class="site-footer__nav" aria-label="Footer navigation">
-              <a class="site-footer__link" href="#systems">SYSTEMS</a>
-              <a class="site-footer__link" href="#philosophy">COMPANY</a>
-              <a
-                class="site-footer__link"
-                href="#contact"
-                data-planned-route="/careers"
-                data-placeholder-note="Careers page is not yet published. Connect with the Thalaxis team below."
-              >
-                CAREERS
-              </a>
-              <a class="site-footer__link" href="#contact">CONTACT</a>
-            </nav>
-            <!-- Add official social/contact links here only when supplied -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">THALAXIS</div>
+          <p class="footer-tagline">Intelligence Beneath. Capability Beyond.</p>
+          <div class="footer-socials">
+            <a href="https://linkedin.com/company/thalaxis-technology" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+            <a href="https://twitter.com/thalaxistech" target="_blank" rel="noopener" class="footer-link">Twitter</a>
+            <a href="https://youtube.com/@thalaxistechnology" target="_blank" rel="noopener" class="footer-link">YouTube</a>
+            <a href="https://github.com/thalaxis-technology" target="_blank" rel="noopener" class="footer-link">GitHub</a>
           </div>
         </div>
 
-        <div class="site-footer__bottom">
-          <p class="site-footer__copyright">
-            &copy; <span data-current-year>2026</span> Thalaxis Technology. All rights reserved.
-          </p>
-          <div class="site-footer__legal">
-            <a
-              class="site-footer__legal-link"
-              href="#footer"
-              data-planned-route="/privacy-policy"
-              data-placeholder-note="Privacy Policy page is scheduled for release prior to launch."
-            >
-              Privacy Policy
-            </a>
-            <a
-              class="site-footer__legal-link"
-              href="#footer"
-              data-planned-route="/terms"
-              data-placeholder-note="Terms and Conditions page is scheduled for release prior to launch."
-            >
-              Terms and Conditions
-            </a>
+        <div class="footer-section">
+          <h4>Company</h4>
+          <nav class="footer-links">
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="products" class="footer-link">Products</a>
+            <a href="careers" class="footer-link">Careers</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-section">
+          <h4>Products</h4>
+          <nav class="footer-links">
+            <a href="product-detail?slug=autonomous-surface-vessel" class="footer-link">Autonomous Surface Vessel</a>
+            <a href="product-detail?slug=deep-submergence-unit" class="footer-link">Deep Submergence Unit</a>
+          </nav>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:info@thalaxistechnology.in" class="footer-link">info@thalaxistechnology.in</a>
           </div>
         </div>
       </div>
-    </footer>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="privacy-policy">Privacy Policy</a>
+          <a href="terms-and-conditions">Terms &amp; Conditions</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Thalaxis Technology</p>
+      </div>
+    </div>
+  </footer>
 
     <!-- CONFIGURABLE PLACEHOLDER ROUTE NOTICE -->
     <div class="route-notice" role="status" aria-live="polite" data-route-notice>
